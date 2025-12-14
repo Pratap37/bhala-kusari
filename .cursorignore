@@ -1,0 +1,23 @@
+# Cursor ignore file
+# This file tells Cursor which files to ignore when indexing/searching
+
+# Ignore common build and dependency directories
+node_modules/
+.next/
+out/
+build/
+.vercel/
+
+# Ignore other env files but allow .env.local
+.env
+.env.production
+.env.development
+.env.test
+.env*.local
+!.env.local
+
+# Ignore other common files
+*.log
+.DS_Store
+*.tsbuildinfo
+coverage/
